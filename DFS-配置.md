@@ -7,3 +7,6 @@
 * define('redis_auth','123qwe');redis认证密码
 * define('LISTENPATH',dirname(__DIR__).'/img');配置监听目录，dfs支持无限子目录监听
 * define('allsysnc',true);是否允许扫描本地已存在的文件或者目录同步
+* define('maxpackage', 1024 * 1024 * 200);配置协议包的最大长度
+* define('Bincmd', '/usr/local/php/bin/php');配置php的绝对路劲
+* define('file_arg', 'dfs');配置项目名称
