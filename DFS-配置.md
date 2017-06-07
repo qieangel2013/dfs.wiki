@@ -1,4 +1,4 @@
-#配置文件
+# 配置文件
 * define('ServerIp',"0.0.0.0"); 配置服务器监听ip地址
 * define('ServerPort',"9508");配置服务器监听端口
 * define('ServerLog',dirname(__DIR__).'/log/FileDistributed.log');配置服务器日志路径
